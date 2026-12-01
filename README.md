@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-You're possibly looking for [crydafan](https://github.com/crydafan/) or my old account [MDNSSKNGHT](https://github.com/MDNSSKNGHT/). Why did I decided to create a new account? I'm not quite sure now. Why a third account? I'm not sure either but I'm glad you found me! You can find me on [LinkedIn](https://www.linkedin.com/in/leonardoestacio/) too.
+You're possibly looking for [crydafan](https://github.com/crydafan/) or my old account [MDNSSKNGHT](https://github.com/MDNSSKNGHT/). You can find me on [LinkedIn](https://www.linkedin.com/in/leonardoestacio/) too.
 
 <!--
 **LeonardoEstacio/LeonardoEstacio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
